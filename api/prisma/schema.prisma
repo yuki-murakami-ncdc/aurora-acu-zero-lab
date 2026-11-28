@@ -1,0 +1,21 @@
+// Prisma ORM 7 (driver adapter 構成)
+// 接続URLは prisma.config.ts 側で指定する（v7 では schema に url を書かない）
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  // tsc でビルドして node で実行するので、生成コードの import を .js にする
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Todo {
+  id        Int      @id @default(autoincrement())
+  title     String
+  done      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
