@@ -49,3 +49,7 @@ cd infra && npx cdk destroy
 ```
 
 ALB と Fargate は時間課金なので、検証が終わったら必ず削除してください。
+
+## ライセンス
+
+MIT

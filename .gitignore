@@ -7,3 +7,5 @@ api/src/generated/
 .DS_Store
 infra/cdk.context.json
 article/
+CLAUDE.md
+docs/
